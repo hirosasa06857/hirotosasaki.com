@@ -189,6 +189,10 @@ p {
   border-bottom: 1px solid var(--border);
 }
 
+.section[id] {
+  scroll-margin-top: 88px;
+}
+
 .section:last-child {
   border-bottom: 0;
 }
@@ -297,5 +301,9 @@ p {
   .cv-summary div {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+
+  .section[id] {
+    scroll-margin-top: 130px;
   }
 }

@@ -7,21 +7,21 @@ const translations = {
     eyebrow: "Mathematics / Noncommutative Geometry",
     lead: "Ph.D. candidate in the Department of Mathematics at Washington University in St. Louis.",
     introBody:
-      "I work around operator algebras and noncommutative geometry, with particular interests in K-theory, cyclic cohomology, higher index theory on foliations and related applications.",
+      "My research focuses on operator algebras and noncommutative geometry, particularly K-theory, cyclic cohomology, higher index theory on foliations, and related applications.",
     introPublicationsLink: "Publications",
     introCvLink: "Curriculum vitae",
     aboutTitle: "About",
     aboutBody:
-      "I am currently a Ph.D. student at the Department of Mathematics, Washington University in St. Louis. My advisors are Prof. Xiang Tang and Prof. Yanli Song. Before coming to Washington University in St. Louis, I studied mathematics at the University of Tokyo.",
+      "I am currently a Ph.D. student at the Department of Mathematics, Washington University in St. Louis. My advisors are Prof. Xiang Tang and Prof. Yanli Song. Before coming to Washington University in St. Louis, I studied mathematics at The University of Tokyo.",
     publicationsTitle: "Publications and Preprints",
     publicationsBody: "Under construction...",
     cvTitle: "CV",
     cvBody:
       "A brief excerpt from my curriculum vitae is below. For details, see the full PDF.",
     cvCurrentLabel: "Current",
-    cvCurrentValue: "Candidate of Ph.D. in Mathematics, Washington University in St. Louis.",
+    cvCurrentValue: "Ph.D. Candidate in Mathematics at Washington University in St. Louis.",
     cvEducationLabel: "Education",
-    cvEducationValue: "B.S. in Mathematics, University of Tokyo, 2024.",
+    cvEducationValue: "B.S. in Mathematics, The University of Tokyo, 2024.",
     cvFellowshipLabel: "Fellowship",
     cvFellowshipValue:
       "Overseas Predoctoral Fellow, Toyota Physical and Chemical Research Institute.",
