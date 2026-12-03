@@ -22,9 +22,6 @@ const translations = {
     cvCurrentValue: "Ph.D. Candidate in Mathematics at Washington University in St. Louis.",
     cvEducationLabel: "Education",
     cvEducationValue: "B.S. in Mathematics, The University of Tokyo, 2024.",
-    cvFellowshipLabel: "Fellowship",
-    cvFellowshipValue:
-      "Overseas Predoctoral Fellow, Toyota Physical and Chemical Research Institute.",
     cvLink: "See full CV (PDF)",
     contactTitle: "Contact",
     contactEmailLabel: "Email",
@@ -56,8 +53,6 @@ const translations = {
     cvCurrentValue: "Washington University in St. Louis 数学科博士課程",
     cvEducationLabel: "学歴",
     cvEducationValue: "東京大学理学部数学科2024年度卒業",
-    cvFellowshipLabel: "フェローシップ",
-    cvFellowshipValue: "豊田理化学研究所 海外大学院進学支援制度",
     cvLink: "詳細な CV を見る (PDF)",
     contactTitle: "連絡先",
     contactEmailLabel: "メール",
